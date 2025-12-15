@@ -1,0 +1,206 @@
+@media (max-width: 1500px) {
+    html {
+        font-size: 88%;
+    }
+
+
+    /* HOME EXPLORE*/
+
+
+
+
+}
+
+@media (max-width: 1280px) {
+
+
+    /* HOME EXPLORE*/
+
+
+    /*DEALS*/
+
+    .box-deals {
+        width: 45%;
+        margin: 1%;
+    }
+
+    /*DRINKS*/
+
+
+
+}
+
+@media (max-width: 1025px) {
+    html {
+        font-size: 80%;
+    }
+
+    .container {
+        padding: 0.3em;
+    }
+
+
+
+    /* HOME EXPLORE*/
+    .home-hero {
+        grid-template-columns: 1fr 1fr;
+        min-height: 65vh;
+    }
+
+    .hero-image-side {
+        padding: 50px 0;
+    }
+
+    .yellow-circle-bg {
+        width: 70%;
+        height: 80%;
+        left: 1%;
+    }
+
+    .burger-img {
+        width: 60%;
+    }
+
+    .hero-content-side {
+
+        padding: 40px 5%;
+    }
+
+    .hero-headline {
+        font-size: 3.5rem;
+    }
+
+    /*ABOUT US*/
+    .wrapper-about p {
+        font-size: 1.3em;
+        line-height: 1.6em;
+    }
+
+    
+
+
+
+}
+
+@media (max-width: 845px) {
+    html {
+        font-size: 65%;
+    }
+
+
+    /* HOME */
+    .home-hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .hero-image-side {
+        padding: 50px 0;
+    }
+
+    .yellow-circle-bg {
+        width: 70%;
+        height: 80%;
+        left: 1%;
+    }
+
+    .burger-img {
+        width: 60%;
+    }
+
+    .hero-content-side {
+        align-items: center;
+        text-align: center;
+        padding: 40px 5%;
+    }
+
+    .hero-headline {
+        font-size: 3.5rem;
+    }
+
+
+    /* DEALS*/
+    .food-menu-box {
+        width: 90%;
+        height: 13em;
+        margin: 1.7%;
+
+
+    }
+
+    .box-deals {
+        width: 45%;
+        margin: 1.5%;
+    }
+
+    /*ABOUT US*/
+    .wrapper-about p {
+        font-size: 1.1em;
+        line-height: 1.4em;
+    }
+
+}
+
+@media (max-width: 575px) {
+    html {
+        font-size: 70%;
+    }
+
+
+
+    .btn {
+        padding: 0.8em;
+    }
+
+
+    /* DEALS*/
+    .food-menu-box {
+        width: 90%;
+        height: 13em;
+        margin: 1.7%;
+
+
+    }
+
+    .food-menu-desc {
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.food-price {
+    font-size: 1.2rem;
+    margin: 2% 0;
+}
+
+.food-detail {
+    font-size: 1em;
+    color: #747d8c;
+}
+
+    .box-deals {
+        width: 90%;
+        margin: 2%;
+        float: center;
+    }
+
+    .box-deals h4 {
+        font-size: 1.2em;
+    }
+
+    /*ABOUT US*/
+    .wrapper-about p {
+        font-size: 1.1em;
+        line-height: 1.5em;
+    }
+
+
+    .wrapper-images {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.3em;
+
+
+    }
+
+
+}
